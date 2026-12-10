@@ -1,65 +1,52 @@
-# Hi there, I'm Juan Bautista! 👋
+# Hi, I'm Juan Bautista 👋
 
 ![Profile Banner](https://github.com/Shadowy-22/Shadowy-22/assets/119075581/40999ce8-b232-4128-90b1-72d0cdfca537)
 
-I'm a passionate **Full-stack Web Developer** with a strong focus on **Backend Development**, currently transitioning from **PHP** to **C# and .NET**. My journey in tech is driven by a love for solving complex challenges and a commitment to continuous learning.
+**Backend / Full Stack Developer** · Java · Spring Boot · React
+IT Analyst graduate (UNSADA, 2026) · Buenos Aires, Argentina · English C2 · Portuguese B2 · Spanish native
 
-## 🔧 Technical Skills
+I build backend systems with **Java and Spring Boot**, with hands-on frontend experience in **React and TypeScript**. In team projects I usually end up as the technical lead: I propose the workflow (GitFlow, reviewed Pull Requests) and the architecture, and help teammates get up to speed. I like understanding *why* things work, not just making them work.
 
-### Front End
-- **Technologies**: HTML, CSS, Tailwind CSS, JavaScript, React.js, Next.js, TypeScript
-  
-  [![My Skills](https://skillicons.dev/icons?i=html,css,tailwind,javascript,react,next,typescript)](https://skillicons.dev)
+## ⭐ Featured project
 
-### Back End
-- **Current Focus**: C#, .NET
-  
-  [![My Skills](https://skillicons.dev/icons?i=cs,dotnet)](https://skillicons.dev)
+### [Control de Accesos](https://github.com/Shadowy-22/control-de-accesos) — access-control platform for gated communities
 
-- **Previous Experience**: PHP, Java, MySQL
-  
-  [![My Skills](https://skillicons.dev/icons?i=php,java,mysql)](https://skillicons.dev)
+Companies register their workers and their insurance documents, each gated community decides who gets in, and guards check people by ID at the gate, seeing instantly whether they can enter and why not. Built by a team of 5 over 12 weeks, up to release 1.0.
 
-### Tools and Methodologies
-- Git, Figma, Trello, SCRUM, MVC, Clean Architecture
-  
-  [![My Skills](https://skillicons.dev/icons?i=git,figma,composer)](https://skillicons.dev)
+- **Security (my area):** Spring Security with JWTs that can be revoked instantly (per-user session versioning), role-based access control and multi-tenant data isolation between communities and companies.
+- **Infrastructure:** the whole app (PostgreSQL, backend, frontend) runs with one Docker Compose command, with nginx as a reverse proxy and configuration through environment variables, no rebuild needed.
+- **Quality:** 400+ JUnit tests, a role-based Postman test collection and 498 test cases traced to the requirements.
 
-## 🚀 Current Focus
+`Java 17` `Spring Boot` `Spring Security` `PostgreSQL` `Flyway` `React` `TypeScript` `Ant Design` `TanStack Query` `Docker` `nginx`
 
-I am currently enhancing my skills in **C#** and **.NET** through hands-on projects, including:
-- Building REST APIs with **ASP.NET Core**
-- Implementing **Clean Architecture** principles
-- Utilizing **CQRS and MediatR** patterns
-- Setting up authentication with **ASP.NET Core Identity**
+## 🔧 Tech stack
 
-I believe this transition will enable me to create scalable, high-performance web applications and expand my capabilities as a developer.
+**Backend**
 
-## 🌱 Growth Mindset
+[![Backend](https://skillicons.dev/icons?i=java,spring,cs,dotnet,php,postgres,mysql)](https://skillicons.dev)
 
-I'm always eager to learn and grow. My goal is to join a team where I can contribute my skills, learn from others, and continue evolving as a developer. If you're interested in collaborating or have exciting opportunities, feel free to reach out!
+**Frontend**
 
-Let’s connect and build something amazing together!
+[![Frontend](https://skillicons.dev/icons?i=react,ts,js,nextjs,tailwind,sass,html,css)](https://skillicons.dev)
 
-## 📫 Contact:
+**DevOps & tools**
+
+[![Tools](https://skillicons.dev/icons?i=docker,nginx,linux,bash,git,github,postman,figma)](https://skillicons.dev)
+
+## 📂 Other projects
+
+- **[DevWebCamp](https://github.com/Shadowy-22/DevWebCamp_PHP_MVC)**: conference website in PHP (MVC, Active Record) with event management and PayPal payments.
+- **[gestion-turnos-isfw-ii](https://github.com/Shadowy-22/gestion-turnos-isfw-ii)**: appointment management system in Java with a layered architecture (Software Engineering II).
+- **[FacultyManager](https://github.com/Shadowy-22/FacultyManager)**: Java system for managing faculty members, using the Command pattern.
+
+## 🤝 How I work
+
+- GitFlow, Pull Requests with code review, Scrum.
+- Clear documentation: installation manuals, technical annexes, READMEs.
+- AI-assisted development: I use AI to move faster, and I review and understand everything I ship.
+
+## 📫 Contact
 
 [![LinkedIn](https://img.shields.io/badge/Juan_Bautista_Aguilar-LinkedIn-blue?style=for-the-badge&logo=LinkedIn&logoColor=white&labelColor=101010)](https://www.linkedin.com/in/juan-bautista-aguilar-01778715b/)
+
 [![Email](https://img.shields.io/badge/juanbautistaaguilar21@gmail.com-email-D14836?style=for-the-badge&logo=gmail&logoColor=white&labelColor=101010)](mailto:juanbautistaaguilar21@gmail.com)
-
-
-
-
-<!--
-**Shadowy-22/Shadowy-22** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
